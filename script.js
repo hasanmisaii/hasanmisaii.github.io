@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
           "authors": "Misaii, H. [Hasan], Kesse-Guyot, E., & Mariotti, F.",
           "title": "Dynamic life-expectancy modeling of shifting from animal-based to plant-based foods using individual-level dietary record substitution",
           "journal": "The American Journal of Clinical Nutrition",
-          "status": "Submitted-April 2026",
+          "status": "Published",
           "url": "https://doi.org/10.1016/j.ajcnut.2026.101590"
       },
       {
@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
           "authors": "Misaii, H. [Hasan], Kesse-Guyot, E., & Mariotti, F.",
           "title": "Modelling usual nutrient intake distribution: A comprehensive comparative study using hierarchical models",
           "journal": "The Journal of Nutrition",
-          "status": "April 2026",
+          "status": "Published",
           "url": "https://doi.org/10.1016/j.tjnut.2026.101542",
           "doi": "10.1016/j.tjnut.2026.101542"
       },
